@@ -1,8 +1,12 @@
+import GridContainer from '@/components/GridContainer/GridContainer'
 import Hero from '@/components/Hero/Hero'
 
 const page = () => {
   return (
-    <Hero />
+    <div className="">
+      <Hero />
+      <GridContainer />
+    </div>
   )
 }
 
